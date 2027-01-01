@@ -5,21 +5,21 @@
 class Gs < Formula
   desc "A small, opinionated stacked-diff tool for git."
   homepage "https://gitstack.sh"
-  version "0.24.0"
+  version "0.25.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.24.0/gitstack_0.24.0_darwin_amd64.tar.gz"
-      sha256 "6eea9424533b4297d955fc8dde5bd7274478baa760027d19dec2a043ac881356"
+      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.25.0/gitstack_0.25.0_darwin_amd64.tar.gz"
+      sha256 "629f90d77877033d05090d34d7348dff67da435d7754e08a4cf49e608485c389"
 
       define_method(:install) do
         bin.install "gs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.24.0/gitstack_0.24.0_darwin_arm64.tar.gz"
-      sha256 "ecec464e6094337a29c8f7c3a941c9b4d46061ce80c5d4bd09191a5a5418c11c"
+      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.25.0/gitstack_0.25.0_darwin_arm64.tar.gz"
+      sha256 "5bed3a70ea6ad6dac86d43f49d9b30acf7d7d4424f3f9015ed0e00088f3004cf"
 
       define_method(:install) do
         bin.install "gs"
@@ -29,15 +29,15 @@ class Gs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.24.0/gitstack_0.24.0_linux_amd64.tar.gz"
-      sha256 "41b5471dc96bfb3dbe64cdb3f04dfa25c9734bd463ab7329a424172d8c3af9dc"
+      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.25.0/gitstack_0.25.0_linux_amd64.tar.gz"
+      sha256 "6902fbf4409862f9694d052515cbeb69a1a7e91a78adf1abbb009a8f27f50358"
       define_method(:install) do
         bin.install "gs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.24.0/gitstack_0.24.0_linux_arm64.tar.gz"
-      sha256 "276042af3b67639f98b1e22e826896be7761f91cf16f8f01babe7edbb7a5eb4b"
+      url "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.25.0/gitstack_0.25.0_linux_arm64.tar.gz"
+      sha256 "61d26ddacfd402084992e4f06782e9a5957139d3cec4e84fb6512ae8d21ba404"
       define_method(:install) do
         bin.install "gs"
       end
